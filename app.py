@@ -7,3 +7,6 @@ hours = input("How many hours did you study today?")
 # Task 3: Convert input and calculate weekly hours
 hours = float(hours)
 weekly_hours = hours * 7
+
+# Task 4: Print the result
+print(f"You are on track to study {weekly_hours} hours this week.")
