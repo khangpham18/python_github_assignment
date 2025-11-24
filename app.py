@@ -10,3 +10,11 @@ weekly_hours = hours * 7
 
 # Task 4: Print the result
 print(f"You are on track to study {weekly_hours} hours this week.")
+
+# Task 5: Handle invalid number input
+try:
+    hours = float(hours)
+except ValueError: 
+    print("Please enter a valid number.")
+    exit()
+weekly_hours = hours * 7
