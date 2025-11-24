@@ -18,3 +18,5 @@ except ValueError:
     print("Please enter a valid number.")
     exit()
 weekly_hours = hours * 7
+
+# Task 6: Final Cleanup & Comments
